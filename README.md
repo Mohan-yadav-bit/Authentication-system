@@ -82,7 +82,7 @@ Step 2 — Start server
 npm run dev
 
 Server will start on:
-http://localhost:5000
+http://localhost:4000
 
 
 ---
